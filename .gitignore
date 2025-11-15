@@ -5,5 +5,5 @@ env/
 node_modules/
 models/
 *.log
-.env
 n8n/
+config.bat
